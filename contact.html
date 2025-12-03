@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Bonsai - Pre-Register for the App</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script src="validation.js" defer></script> 
+</head>
+<body class="bamboo-base">
+    
+    <header class="header-banner">
+        <img src="images/bamboo-forest-header.png" alt="Serene bamboo forest background image" title="A green, calming bamboo forest scene." width="100" class="header-img"> 
+        <h1 class="logo-text">Contact & Pre-Register.</h1>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="vision.html" class="nav-link">Vision</a>
+        <a href="team.html" class="nav-link">Meet the Team</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+
+    <main class="main-content">
+        <section id="contact-info" class="content-section">
+            <h2 class="section-title">Join the Bonsai Waiting List!</h2>
+            <p class="paragraph-text">
+                Be the first to know when the Bonsai app launches. Enter your details below to receive updates on development, beta testing opportunities, and exclusive early-bird access.
+            </p>
+            <p class="paragraph-text">
+                For project inquiries, please email us directly: 
+                <a href="mailto:ricardo7250@interfajardo.edu" class="external-link">ricardo7250@interfajardo.edu</a>.
+            </p>
+        </section>
+
+        <section id="form-section" class="content-section light-bg">
+            <h3 class="subsection-title">Pre-Registration Form</h3>
+            
+            <form id="preRegisterForm" onsubmit="return validateForm()">
+                
+                <label for="fullName">1. Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required>
+                
+                <label for="email">2. Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <p id="emailError" class="error-message"></p>
+
+                <label>3. Interest Level:</label>
+                <div>
+                    <input type="radio" id="beta" name="interest" value="beta" required>
+                    <label for="beta">High (Want to Beta Test)</label>
+                </div>
+                <div>
+                    <input type="radio" id="updates" name="interest" value="updates">
+                    <label for="updates">Medium (Just Updates)</label>
+                </div>
+
+                <label for="comments">4. How did you hear about Bonsai?</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+
+                <button type="submit" class="submit-button">Submit & Pre-Register</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer class="site-footer forest-shadow">
+        <p>
+            &copy; 2025 Bonsai Focus Tool - Ricardo Paz - Universidad Interamericana de Puerto Rico - 
+            <a href="mailto:ricardo7250@interfajardo.edu" class="footer-email-link">ricardo7250@interfajardo.edu</a>
+            - Date: November 25, 2025
+        </p>
+        <p class="references-note">References used for this page are available in the official project documentation.</p>
+        <a href="#top" class="internal-link">Volver Arriba (Back to Top)</a>
+    </footer>
+</body>
+</html>

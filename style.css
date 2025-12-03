@@ -1,0 +1,109 @@
+/* 1. Global Reset and Base Styles (Typography, Colors) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bamboo-base { /* Applied to <body> tag */
+    font-family: 'Inter', sans-serif; /* Clean, modern font */
+    background-color: #F5F5DC; /* Bamboo Base (Soft Off-White/Cream) */
+    color: #456545; /* Forest Shadow (Deep contrast text) */
+    line-height: 1.6; /* Generous spacing for readability (Criteria 10: Spacing) */
+}
+
+.section-title {
+    color: #428542; /* Bonsai Green for headings */
+    margin-bottom: 0.5em; 
+}
+/* 2. Header Styling (Semantic Section 1) */
+.header-banner {
+    width: 100%;
+    position: relative;
+    overflow: hidden; 
+    max-height: 300px; /* Limits size for mobile/web aesthetic */
+}
+
+.header-img { /* Criterio 6: Ensure image scales */
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.logo-text { /* Title (Criterio 1) */
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white; /* Contrast against the green image */
+    background: rgba(126, 196, 126, 0.7); /* Forest Shadow with transparency */
+    padding: 8px 15px;
+    border-radius: 5px; /* Subtle rounding */
+    font-size: 2.5em;
+}
+
+/* 3. Navigation Styling (Semantic Section 2) */
+.main-nav {
+    display: flex; /* Criteria 10: Layout (Flexbox for single line) */
+    justify-content: center;
+    background-color: #4e914e; /* Forest Shadow background */
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(16, 53, 9, 0.1);
+}
+
+.nav-link { /* Criteria 2: Menu without bullets */
+    color: #F5F5DC; /* Bamboo Base for link text */
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; /* Criteria 10: Transitions */
+}
+
+.nav-link:hover {
+    background-color: #8fbc8f93; /* Bonsai Green on hover */
+}
+/* 4. Main Content Area (Semantic Section 3) */
+.main-content {
+    max-width: 1000px; 
+    margin: 40px auto; /* Generous top/bottom margin for breathing room */
+    padding: 0 20px; /* Side padding */
+}
+
+/* 5. Section Styling (Semantic Section 4) */
+.content-section {
+    padding: 40px; 
+    margin-bottom: 40px; /* Generous padding/margin for whitespace */
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+    border: 1px solid #DCDCDC; /* Criteria 10: Borders (Soft Transition) */
+    border-radius: 12px; /* Rounded corners for the soft aesthetic */
+}
+
+/* Additional Styles for the wireframe image */
+.wireframe-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; 
+    margin-top: 20px;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+}
+/* 6. Footer Styling (Semantic Section 5) */
+.site-footer {
+    background-color: #3C583C; /* Forest Shadow background */
+    color: #F5F5DC; /* Bamboo Base text color */
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85em;
+}
+
+.footer-email-link, .internal-link {
+    color: #8FBC8F; /* Bonsai Green for links */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-email-link:hover, .internal-link:hover {
+    color: white;
+}
